@@ -1,1 +1,1 @@
-# Voluntify-Interactive-Map-and-AI-Integrated-Volunteer-Platform
+# Voluntify: Interactive Map and AI Integrated Volunteer Platform
