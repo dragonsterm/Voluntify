@@ -16,7 +16,8 @@ The Figma prototype illustrates the organizer and volunteer views with fictional
 
 ## Planned Final MVP
 
-The first build will focus on a single pilot area. The planned stack is a React and TypeScript frontend, a Go API, PostgreSQL with PostGIS, and a custom MapLibre GL JS map powered by MapTiler Cloud. The map will display MapTiler branding and credit [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+The first build will focus on a single pilot area. The planned stack is a React and TypeScript frontend, a Go API, PostgreSQL with PostGIS, and a styled basemap from the Google Maps JavaScript API. The map will show activity locations and open slots from Voluntify’s database. The demo will use the Dynamic Maps monthly free allowance. Google Maps requires an API key and a billing-enabled project.
+
 
 Gemini will help prepare activity drafts and turn volunteer requests into search filters. Organizers will review the drafts and decide whom to accept. Manual forms and search will support the same workflow.
 
