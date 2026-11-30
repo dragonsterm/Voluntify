@@ -25,7 +25,7 @@ Setup instructions and demo access will be documented with the runnable build.
 
 ## AI assistance
 
-The team used Codex and Google Antigravity as coding-agent harnesses during development, with additional support from ChatGPT and Gemini. ChatGPT and Codex also helped draft and revise the proposal. Codex helped prepare and revise the architecture diagram in Figma. Imagen-generated concept images provided visual references for the Figma mockups. For the Semifinal explanatory video, Google Antigravity assisted with building and rendering the Remotion motion composition and FFmpeg audio/video assembly.
+The team used Codex and Google Antigravity as coding-agent harnesses during development, with additional support from ChatGPT and Gemini. ChatGPT and Codex also helped draft and revise the proposal. Codex helped prepare and revise the architecture diagram in Figma. Imagen-generated concept images provided visual references for the Figma mockups. For the Semifinal explanatory video, Google Antigravity assisted with building and rendering the Remotion motion composition.
 
 ## License
 
